@@ -11,7 +11,7 @@ export const profile = {
 };
 
 export const about = [
-  'I’m a final-year B.E. Computer Science & Engineering student at SAL Engineering & Technical Institute, Ahmedabad (GTU), with a GTU Minor/Honours in Data Science. I learn by building: every concept I pick up turns into a small project I can ship and show.',
+  'I’m a final-year B.E. Computer Science & Engineering student at SAL Engineering & Technical Institute, Ahmedabad (GTU), with a GTU Minor in Data Science. I learn by building: every concept I pick up turns into a small project I can ship and show.',
   'I completed Dr. Angela Yu’s 62-hour Full-Stack Web Development Bootcamp, a Microsoft skill-based internship programme delivered by CloudThat, and the Nasscom FutureSkills Prime GenAI Career Accelerator. I enjoy clean, accessible front ends and simple, well-structured backends.',
 ];
 
@@ -20,7 +20,7 @@ export const skills = [
   { group: 'Frontend', items: ['React', 'Hooks', 'DOM manipulation', 'jQuery', 'Bootstrap', 'Responsive design'] },
   { group: 'Backend', items: ['Node.js', 'Express', 'REST APIs', 'EJS'] },
   { group: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Chrome DevTools', 'npm', 'Vercel'] },
-  { group: 'AI', items: ['Generative AI fundamentals', 'Prompt engineering', 'AI-assisted development', 'Data science (GTU Minor/Honours)'] },
+  { group: 'AI', items: ['Generative AI fundamentals', 'Prompt engineering', 'AI-assisted development', 'Data science (GTU Minor)'] },
 ];
 
 export const certifications = [
@@ -62,7 +62,7 @@ export const education = [
     title: 'Bachelor of Engineering, Computer Science & Engineering',
     place: 'SAL Engineering & Technical Institute, Ahmedabad (affiliated to GTU)',
     period: 'Expected May 2027',
-    note: 'CGPA 7.3 / 10 · GTU Minor/Honours: Data Science',
+    note: 'CGPA 7.3 / 10 · Minor in Data Science (GTU)',
   },
   {
     title: 'Higher Secondary (12th), GSEB',
