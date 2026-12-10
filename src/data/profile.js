@@ -11,7 +11,7 @@ export const profile = {
 };
 
 export const about = [
-  'I’m a final-year B.E. Computer Science & Engineering student at SAL Engineering & Technical Institute, Ahmedabad. I learn by building: every concept I pick up turns into a small project I can ship and show.',
+  'I’m a final-year B.E. Computer Science & Engineering student at SAL Engineering & Technical Institute, Ahmedabad (GTU), with a GTU Minor/Honours in Data Science. I learn by building: every concept I pick up turns into a small project I can ship and show.',
   'I completed Dr. Angela Yu’s 62-hour Full-Stack Web Development Bootcamp, a Microsoft skill-based internship programme delivered by CloudThat, and the Nasscom FutureSkills Prime GenAI Career Accelerator. I enjoy clean, accessible front ends and simple, well-structured backends.',
 ];
 
@@ -20,7 +20,7 @@ export const skills = [
   { group: 'Frontend', items: ['React', 'Hooks', 'DOM manipulation', 'jQuery', 'Bootstrap', 'Responsive design'] },
   { group: 'Backend', items: ['Node.js', 'Express', 'REST APIs', 'EJS'] },
   { group: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Chrome DevTools', 'npm', 'Vercel'] },
-  { group: 'AI', items: ['Generative AI fundamentals', 'Prompt engineering', 'AI-assisted development'] },
+  { group: 'AI', items: ['Generative AI fundamentals', 'Prompt engineering', 'AI-assisted development', 'Data science (GTU Minor/Honours)'] },
 ];
 
 export const certifications = [
@@ -59,21 +59,21 @@ export const certifications = [
 
 export const education = [
   {
-    title: 'B.E. Computer Science & Engineering',
-    place: 'SAL Engineering & Technical Institute, Ahmedabad',
+    title: 'Bachelor of Engineering, Computer Science & Engineering',
+    place: 'SAL Engineering & Technical Institute, Ahmedabad (affiliated to GTU)',
     period: 'Expected May 2027',
-    note: 'CGPA 7.8 / 10',
+    note: 'CGPA 7.3 / 10 · GTU Minor/Honours: Data Science',
   },
   {
-    title: 'Higher Secondary Certificate (12th), GSEB',
-    place: 'Pooja Vidyalaya High School, Ahmedabad',
+    title: 'Higher Secondary (12th), GSEB',
+    place: 'Pooja Vidhyalaya High School, Amraiwadi, Ahmedabad',
     period: '',
-    note: 'Grade C1',
+    note: '60.31% · Grade C1',
   },
   {
-    title: 'Secondary School Certificate (10th), GSEB',
-    place: 'Shardaba Higher and Secondary School, Ahmedabad',
+    title: 'Secondary (10th), GSEB',
+    place: 'Shardaba Higher Secondary School, Vastral, Ahmedabad',
     period: '',
-    note: 'Grade B1',
+    note: '86.67% · Grade A2',
   },
 ];
