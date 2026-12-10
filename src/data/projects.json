@@ -2,57 +2,85 @@
   {
     "title": "Food Ordering App",
     "description": "Full-stack food ordering app: browse a menu, build a cart and place orders, with a REST API backend.",
-    "tags": ["React", "Node.js", "Express", "REST API"],
-    "live": "",
-    "repo": "",
+    "tags": [
+      "React",
+      "Node.js",
+      "Express",
+      "REST API"
+    ],
+    "live": "https://food-ordering-app.vercel.app",
+    "repo": "https://github.com/rishijoshi123/food-ordering-app",
     "featured": true
   },
   {
     "title": "Simon Game",
     "description": "Colour-sequence memory game with growing levels and instant visual and audio feedback on every press.",
-    "tags": ["JavaScript", "jQuery", "HTML", "CSS"],
-    "live": "",
-    "repo": "",
+    "tags": [
+      "JavaScript",
+      "jQuery",
+      "HTML",
+      "CSS"
+    ],
+    "live": "https://rishi-simon-game.vercel.app",
+    "repo": "https://github.com/rishijoshi123/simon_game",
     "featured": true
   },
   {
     "title": "Keeper App",
     "description": "Google Keep–style notes app: add and delete notes, built with reusable React components and state hooks.",
-    "tags": ["React", "Hooks", "JSX"],
-    "live": "",
-    "repo": "",
+    "tags": [
+      "React",
+      "Hooks",
+      "JSX"
+    ],
+    "live": "https://rishi-keeper-app.vercel.app",
+    "repo": "https://github.com/rishijoshi123/keeper-app",
     "featured": true
   },
   {
     "title": "Drum Kit",
     "description": "Playable drum kit that responds to both clicks and keyboard presses, with sound and button animations.",
-    "tags": ["JavaScript", "DOM", "Audio"],
-    "live": "",
-    "repo": "",
+    "tags": [
+      "JavaScript",
+      "DOM",
+      "Audio"
+    ],
+    "live": "https://rishi-drum-kit.vercel.app",
+    "repo": "https://github.com/rishijoshi123/drum-kit",
     "featured": false
   },
   {
     "title": "Dicee",
     "description": "Two-player dice game that rolls random dice on every refresh and announces the winner.",
-    "tags": ["JavaScript", "DOM", "CSS"],
-    "live": "",
-    "repo": "",
+    "tags": [
+      "JavaScript",
+      "DOM",
+      "CSS"
+    ],
+    "live": "https://rishi-dicee-game.vercel.app",
+    "repo": "https://github.com/rishijoshi123/dicee-game",
     "featured": false
   },
   {
     "title": "TinDog",
     "description": "Responsive startup landing page with hero, features, testimonials and pricing sections.",
-    "tags": ["Bootstrap", "HTML", "CSS"],
-    "live": "",
-    "repo": "",
+    "tags": [
+      "Bootstrap",
+      "HTML",
+      "CSS"
+    ],
+    "live": "https://rishi-tindog.vercel.app",
+    "repo": "https://github.com/rishijoshi123/tindog",
     "featured": false
   },
   {
     "title": "HTML Portfolio",
     "description": "My first personal site, written in plain semantic HTML: profile, skills table and contact page.",
-    "tags": ["HTML"],
-    "live": "",
-    "repo": "",
+    "tags": [
+      "HTML"
+    ],
+    "live": "https://rishi-html-portfolio.vercel.app",
+    "repo": "https://github.com/rishijoshi123/html-portfolio",
     "featured": false
   }
 ]
