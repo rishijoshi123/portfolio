@@ -16,11 +16,11 @@ export const about = [
 ];
 
 export const skills = [
-  { group: 'Languages', items: ['JavaScript (ES6+)', 'HTML5', 'CSS3', 'C', 'Python (basic)'] },
-  { group: 'Frontend', items: ['React', 'Hooks', 'DOM manipulation', 'jQuery', 'Bootstrap', 'Responsive design'] },
-  { group: 'Backend', items: ['Node.js', 'Express', 'REST APIs', 'EJS'] },
+  { group: 'Languages', items: ['JavaScript (ES6+)','C', 'Python (basic)', 'SQL(basic)','Java(baisc)'] },
+  { group: 'Frontend', items: ['React', 'HTML5', 'CSS3', 'DOM manipulation', 'jQuery', 'Bootstrap', 'Responsive design'] },
+  { group: 'Backend & Database', items: ['Node.js', 'Express', 'REST APIs', 'EJS', 'PostgreSQL','Authentication'] },
   { group: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Chrome DevTools', 'npm', 'Vercel'] },
-  { group: 'AI', items: ['Generative AI fundamentals', 'Prompt engineering', 'AI-assisted development', 'Data science (GTU Minor)'] },
+  { group: 'AI', items: ['Generative AI fundamentals', 'Prompt engineering','Data science (GTU Minor)'] },
 ];
 
 export const certifications = [
